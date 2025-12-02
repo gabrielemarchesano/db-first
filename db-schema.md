@@ -14,7 +14,7 @@
 
 - year - **YEAR** - *NULL*
 
-- horsepower - **VARCHAR(6)** - *NOTNULL*
+- horsepower - **INT** - *NOTNULL*
 
 - fuel_type - **VARCHAR(10)** - *NOTNULL*
 
@@ -28,6 +28,6 @@
 
 - km_records - **INT** - *NOTNULL*
 
-- price - **VARCHAR(10)** - NOT*NULL*
+- price - **FLOAT(7, 2)** - NOT*NULL*
 
 ---
