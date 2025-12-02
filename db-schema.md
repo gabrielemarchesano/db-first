@@ -16,17 +16,18 @@
 
 - horsepower - **VARCHAR(6)** - *NOTNULL*
 
-- fuel type - **VARCHAR(10)** - *NOTNULL*
+- fuel_type - **VARCHAR(10)** - *NOTNULL*
 
-- number of doors - **TINYINT** - *NULL*
+- number_of_doors - **TINYINT** - *NULL*
 
-- ?number of wheels - **TINYINT** - *NULL*
+- ?number_of_wheels - **TINYINT** - *NULL*
 
 - color - **VARCHAR(15)** - *NULL*
 
 - dimension - **TEXT** - *NOTNULL*
 
-- km records - **INT** - *NOTNULL*
+- km_records - **INT** - *NOTNULL*
 
 - price - **VARCHAR(10)** - NOT*NULL*
 
+---
